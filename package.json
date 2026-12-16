@@ -1,0 +1,36 @@
+{
+  "name": "slopsquat",
+  "version": "1.0.0",
+  "description": "Flag npm names that look like popular packages before you install them.",
+  "type": "module",
+  "bin": {
+    "slopsquat": "src/cli.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "test",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "slopsquat": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "npm",
+    "security",
+    "slopsquatting",
+    "typosquat",
+    "supply-chain",
+    "dependencies",
+    "cli"
+  ],
+  "license": "MIT"
+}
